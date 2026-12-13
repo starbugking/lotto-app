@@ -1,7 +1,20 @@
 {
-  "lastUpdate": "2026-12-05",
-  "latestRound": 1253,
+  "lastUpdate": "2026-12-13",
+  "latestRound": 1254,
   "data": [
+    {
+      "round": 1254,
+      "numbers": [
+        24,
+        33,
+        36,
+        39,
+        41,
+        43
+      ],
+      "bonus": 23,
+      "date": "2026-12-12"
+    },
     {
       "round": 1253,
       "numbers": [
